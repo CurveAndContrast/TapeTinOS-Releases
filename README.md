@@ -88,10 +88,7 @@ TapeTinOS is free. If you like it, you can buy me a coffee: [Support me on Ko-fi
 
 ### Doom (work in progress)
 
-<img align="right" width="260" src="img/doom-title.png" alt="Freedoom title screen on the player">
-
-- Will come with [Freedoom](https://freedoom.github.io/) (shown here), a free game in the style of Doom
-- Also runs the original DOOM shareware episode, a [free download from id Software](https://www.doomworld.com/idgames/idstuff/doom/doom19s)
+<img align="right" width="260" src="img/doom-clip.gif" alt="Doom running on the SNOWSKY ECHO, filmed with a phone">
 
 <br clear="both">
 
