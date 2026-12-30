@@ -1,0 +1,77 @@
+TapeTinOS - Terms of Use
+
+Version 1.0, 23 December 2026
+
+Provider ("we"):
+   Curve & Contrast (sole proprietorship, Vienna, Austria)
+   E-mail: support@tapetin.com
+   Full company details: https://tapetin.com/legal-notice/
+
+"The software" means the TapeTinOS firmware image (ECHOVnnn.IMG or
+TAPETIN.IMG), tapetin-rescue.exe, and the accompanying documentation. By installing
+or using the software, you agree to these terms. The terms included with your
+version apply to that version.
+
+1. Permitted use
+   We grant you a non-exclusive, free-of-charge right to install and use the
+   software for personal use on compatible players.
+
+2. Restrictions
+   - Do not sell or rent the software, or charge for installing it or for
+     players sold with it pre-installed.
+   - Do not redistribute or re-upload copies elsewhere without our permission.
+   - Do not distribute modified versions or present the software as your own.
+   Selling your own used player with the software installed is fine, as long as
+   you do not charge extra for the software.
+
+3. Closed source and statutory rights
+   The software is closed source. Reverse engineering, decompilation, or
+   modification is permitted only where mandatory law or a third-party licence
+   allows it. Your mandatory statutory rights remain unaffected - in
+   particular, to make a backup copy, to observe and test how the software
+   works, or to decompile it within legal limits for interoperability.
+
+4. Third-party components
+   The software includes third-party libraries and fonts under their own
+   licences, listed in LICENSES.TXT (available next to the download and on the
+   player in the hidden TAPETIN.OS folder). Those licences take precedence for
+   their respective components, and nothing in these terms restricts the rights
+   they grant.
+
+5. Independence and your files
+   TapeTinOS is an independent project and is not made, supported, or approved
+   by FiiO, SNOWSKY, Rockchip, or Nintendo. It contains no official firmware,
+   music, or games; product names belong to their respective owners. You are
+   responsible for ensuring that you have the right to use any audio files, EQ
+   profiles, or game ROMs you load onto the player.
+
+6. Risks, warranty, and updates
+   Replacing firmware carries risks: you may lose files, the player may stop
+   working, and it may affect the manufacturer's warranty. Back up your data
+   first, follow the instructions and "Known limits" on the download page, and
+   start with a low volume. The software is provided free of charge. We make no
+   promise that it is error-free, fit for a particular purpose, or that support
+   or future updates will be provided. Any mandatory statutory warranty or
+   update rights remain unaffected.
+
+7. Liability
+   We are liable without limitation in accordance with applicable law:
+   - for damage caused by intent or gross negligence (by us or our vicarious
+     agents),
+   - for injury to life, body, or health,
+   - under product liability law or any other mandatory statutory liability.
+   For all other damage caused by slight negligence - such as lost files or a
+   player that no longer works - we and our vicarious agents are not liable.
+
+8. Voluntary support
+   Voluntary tips via Ko-fi are entirely optional. They are not payment for the
+   software, and you receive nothing in return - no extra features, early
+   access, support, or extended warranty. Tips go to a commercial sole
+   proprietorship, not a charity, and are not tax-deductible donations. Any
+   optional thank-you mention by name is a voluntary courtesy, not an owed or
+   paid service, and excludes links or advertisements.
+
+9. Governing law
+   Austrian law applies, excluding conflict-of-law rules. If you are a consumer
+   residing in another country, mandatory consumer protection rules of your
+   country of residence remain unaffected.
