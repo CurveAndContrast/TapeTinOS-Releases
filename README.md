@@ -118,6 +118,8 @@ TapeTinOS is free. If you like it, you can buy me a coffee: [Support me on Ko-fi
 2. Copy `ECHOV101.IMG` into the main folder of the player's internal storage.
 3. Eject the player, unplug it and restart it. It installs by itself and then starts.
 
+If the first install does not start, see [Troubleshooting](#troubleshooting).
+
 ### Update
 
 Connect the player, choose File transfer and copy the new `ECHOV101.IMG` into the main folder of the internal storage.
@@ -146,7 +148,7 @@ Copy Equalizer APO / AutoEQ `.txt` profiles into `\EQ\` on the player or the mic
 
 ### The player does not install the file
 
-The file must be named exactly `ECHOV101.IMG`, not `ECHOV101 (1).IMG`, and be in the main folder of the internal storage, not on the microSD card. If the FiiO firmware comes back, delete the file, free up some space and copy it again.
+The file must be named exactly `ECHOV101.IMG`, not `ECHOV101 (1).IMG`, and be in the main folder of the internal storage, not on the microSD card. If the FiiO firmware comes back, delete the file, free up some space and copy it again. If that does not help, back up your files, take out the microSD card, format the internal storage in the FiiO settings and copy the file again. Formatting erases everything on the internal storage.
 
 ### The player freezes or does not start
 
