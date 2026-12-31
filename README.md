@@ -13,7 +13,7 @@ No ads, no account, no data collection, nothing to unlock.
 
 <a href="https://github.com/CurveAndContrast/TapeTinOS-Releases/releases/latest/download/ECHOV101.IMG"><picture><source srcset="img/download-dark.png" media="(prefers-color-scheme: dark)"><img height="47" src="img/download-light.png" alt="Download ECHOV101.IMG"></picture></a>
 
-0.1.0 · [all files](https://github.com/CurveAndContrast/TapeTinOS-Releases/releases)
+Version 0.1.0 · [all files](https://github.com/CurveAndContrast/TapeTinOS-Releases/releases)
 
 TapeTinOS is free. If you like it, you can buy me a coffee: [Support me on Ko-fi](https://ko-fi.com/curveandcontrast).
 
@@ -148,7 +148,13 @@ Copy Equalizer APO / AutoEQ `.txt` profiles into `\EQ\` on the player or the mic
 
 ### The player does not install the file
 
-The file must be named exactly `ECHOV101.IMG`, not `ECHOV101 (1).IMG`, and be in the main folder of the internal storage, not on the microSD card. If the FiiO firmware comes back, delete the file, free up some space and copy it again. If that does not help, back up your files, take out the microSD card, format the internal storage in the FiiO settings and copy the file again. Formatting erases everything on the internal storage.
+The file must be named exactly `ECHOV101.IMG`, not `ECHOV101 (1).IMG`, and be in the main folder of the internal storage, not on the microSD card.
+
+FiiO's own updater sometimes fails at the first install. If the FiiO firmware is still there, this helps:
+
+1. Back up your files and take out the microSD card.
+2. Format the internal storage in the FiiO settings. This erases it.
+3. Copy `ECHOV101.IMG` before anything else, then unplug and restart.
 
 ### The player freezes or does not start
 
